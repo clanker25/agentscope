@@ -1,0 +1,37 @@
+name: gpt-4o-mini-tts
+label: GPT-4o Mini TTS
+# https://developers.openai.com/api/docs/deprecations
+status: deprecated
+deprecated_at: "2027-01-06T00:00:00"
+# Release date source: https://openai.com/index/introducing-our-next-generation-audio-models/
+release_date: 2024-03-20
+voice_cloning: true
+
+input_types:
+  - text/plain
+
+output_types:
+  - audio/mpeg
+  - audio/opus
+  - audio/aac
+  - audio/flac
+  - audio/wav
+  - audio/pcm
+
+voices:
+  # Source: https://platform.openai.com/docs/guides/text-to-speech
+  - alloy
+  - ash
+  - ballad
+  - coral
+  - echo
+  - fable
+  - onyx
+  - nova
+  - sage
+  - shimmer
+  - verse
+  - marin
+  - cedar
+
+parameter_overrides: {}
